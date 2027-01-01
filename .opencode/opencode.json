@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "orchestrator",
+  "mcp": {
+    "servers": {
+      "mrc-board": {
+        "type": "local",
+        "command": [
+          "/snap/code/287/usr/share/code/code",
+          "/home/musa/.vscode/extensions/mostafarastegar.mrc-board-0.1.0/mcp/mrc-board-mcp.mjs"
+        ],
+        "cwd": "/home/musa/project/vibecode-workshop",
+        "environment": {
+          "ELECTRON_RUN_AS_NODE": "1",
+          "MRC_BOARD_DB_PATH": "/home/musa/project/vibecode-workshop/.opencode/mrc-board/board.db"
+        }
+      }
+    }
+  }
+}
